@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item *)",
+      "PowerShell(npm install *)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(winget *)",
+      "PowerShell(Invoke-WebRequest -Uri \"https://mirrors.huaweicloud.com/git-for-windows/v2.47.1.windows.1/Git-2.47.1-64-bit.exe\" -OutFile \"$env:TEMP\\\\Git-2.47.1-64-bit.exe\" -UseBasicParsing 2>&1)",
+      "PowerShell(Start-Process -FilePath \"$env:TEMP\\\\Git-2.47.1-64-bit.exe\" -ArgumentList '/VERYSILENT','/NORESTART','/NOCANCEL','/SP-','/CLOSEAPPLICATIONS','/RESTARTAPPLICATIONS','/COMPONENTS=\"icons,ext\\\\reg\\\\shellhere,assoc,assoc_sh\"' -Wait -PassThru 2>&1)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" --version)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" config --global user.name \"pagezzn9\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" config --global user.email \"3117108330@qq.com\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" config --global --list)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\usr\\\\bin\\\\ssh.exe\" -T git@github.com 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\usr\\\\bin\\\\ssh.exe\" -T -p 443 git@ssh.github.com 2>&1)",
+      "PowerShell(Add-Content *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" status 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" init \"C:\\\\Users\\\\31171\\\\first.cc\" 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" add -A 2>&1)"
+    ]
+  }
+}

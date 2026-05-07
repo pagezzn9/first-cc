@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Timer Section -->
+    <div class="timer-section">
+      <div class="mode-tabs">
+        <button class="mode-tab active" data-mode="focus">专注</button>
+        <button class="mode-tab" data-mode="shortBreak">短休息</button>
+        <button class="mode-tab" data-mode="longBreak">长休息</button>
+      </div>
+      <div class="timer-circle">
+        <svg class="progress-ring" viewBox="0 0 200 200">
+          <circle class="progress-ring-bg" cx="100" cy="100" r="90" />
+          <circle class="progress-ring-fill" cx="100" cy="100" r="90" />
+        </svg>
+        <div class="timer-display">
+          <span class="time" id="timer-time">25:00</span>
+          <span class="label" id="timer-label">专注时间</span>
+        </div>
+      </div>
+      <div class="timer-controls">
+        <button id="btn-start" class="btn-primary">开始</button>
+        <button id="btn-reset" class="btn-secondary">重置</button>
+      </div>
+      <div class="session-count">已完成 <span id="session-count">0</span> 个番茄</div>
+    </div>
+
+    <!-- Task Section -->
+    <div class="task-section">
+      <div class="section-header">
+        <h2>任务列表</h2>
+      </div>
+      <div class="task-input-row">
+        <input type="text" id="task-input" placeholder="添加新任务..." />
+        <button id="btn-add-task">添加</button>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="stats-section">
+      <div class="section-header">
+        <h2>今日统计</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value" id="stat-pomodoros">0</div>
+          <div class="stat-label">番茄数</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-minutes">0</div>
+          <div class="stat-label">专注分钟</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-tasks">0</div>
+          <div class="stat-label">完成任务</div>
+        </div>
+      </div>
+      <div class="weekly-chart">
+        <h3>本周概览</h3>
+        <div class="chart-bars" id="weekly-bars"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

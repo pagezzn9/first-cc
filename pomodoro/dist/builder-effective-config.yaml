@@ -1,0 +1,9 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.pomodoro.timer
+productName: 番茄钟
+win:
+  target: nsis
+files: []
+electronVersion: 33.4.11
